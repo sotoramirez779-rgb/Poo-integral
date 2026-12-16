@@ -1,7 +1,6 @@
 # AndesRent – Sistema de alquiler de equipos de aventura
 
 Evaluación Integral Final – Programación Orientada a Objetos
-
 ## Propósito
 Aplicación de consola en Java para gestionar el alquiler de equipos de aventura (bicicletas, carpas y kayaks):
 registro de clientes, control de disponibilidad, cálculo de costos con descuentos e IGV, y reportes.
