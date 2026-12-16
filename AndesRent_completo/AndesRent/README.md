@@ -9,7 +9,7 @@ Equivale al caso "productos, clientes y ventas": Equipo = producto, Cliente = cl
 ## Integrantes
 - Alejandro Vicente Cori Contreras 
 - Natalia Milene Rojas Escudero
-- Luigui Alva Sánchez
+- Luigi Alva Sánchez
 - Sergio  Enrique Vargas Fernández
 - Ronald Yamil Soto Ramirez
 
