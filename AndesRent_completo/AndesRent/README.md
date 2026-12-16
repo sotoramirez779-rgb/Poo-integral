@@ -14,7 +14,7 @@ Equivale al caso "productos, clientes y ventas": Equipo = producto, Cliente = cl
 - Ronald Yamil Soto Ramirez
 
 ## Video de exposición
-👉 **[Ver video en YouTube](PEGAR_ENLACE_AQUI)**
+👉 **[Ver video en YouTube](https://www.youtube.com/watch?v=Pi6T2Osj7Zg)**
 
 ## Tecnologías
 Java 17+ (probado en 21), consola, colecciones (`ArrayList`, `LinkedHashMap`), `java.time`.
